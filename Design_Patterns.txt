@@ -1,0 +1,31 @@
+#What are Design Patterns?
+Design Patterns are nothing but, you can say, documented and tested solutions for recurring problems in a given context. So, in simple words, we can say that Design Patterns are reusable solutions to the problems that, as developers, we encounter in our day-to-day programming. Design Patterns are used to solve the problems of Object Generation and Integration. As we progress in this Design Patterns series, you will understand what Object Generation and Integration problems are and how we solve them using different design patterns.
+
+#Types of Design Patterns
+Gang of Four (GOF) categorized the Design Pattern into three main categories based on the three problem areas (Object Creation and Initialization, Structural Changes of Classes and Interfaces, and the Relationship Between Classes and communication Between Objects) of software architecture. They are as follows.
+
+Creational Design Pattern (Object Creation and Initialization)
+Structural Design Pattern (Structural Changes of Classes, and Interfaces, and the Relationship Between Classes)
+Behavioral Design Pattern (Communication Between Objects)
+
+#Creational Design Patterns:
+The Creational Design Pattern deals with Object Creation and Initialization. The Creational Design Pattern gives the programmer more flexibility in deciding which objects need to be created for a given case. For example, if we have a huge project, a huge project means we have a lot of classes, and a lot of classes means we are dealing with many objects. So we need to create different objects (like new Customer(), new Product(), new Invoice(), etc.) based on some conditions.
+
+If the object creation logic based on some condition is implemented in the client code, then it leads to a lot of complicated logic in the client code. Client code means the class that is going to consume the object. That means if the object creations and initialization logic are not centralized, it leads to a complicated client code.
+
+The Creational Design Pattern helps us to centralize the object creation and initialization logic, and depending upon the condition, it will create and initialize the appropriate object and return that object to the client. Then, the client can consume the object by calling the necessary methods and properties. The client does not know how the object is created and initialized. If this is unclear now, don’t worry; we will discuss Creational Design Patterns in detail in our upcoming articles.
+
+Examples of Creational Design Patterns are Singleton, Factory, Builder, Prototype, Fluent Interface, Factory Method, and Abstract Factory.
+
+So, these patterns deal with object creation mechanisms, trying to create objects in a manner suitable to the situation. The basic approach to object creation might result in design problems or increased complexity. Creational design patterns solve this problem by controlling the object-creation process.
+
+#Structural Design Patterns: 
+The Structural Design Pattern is used to Manage the Structure of Classes and Interfaces and the Relationship Between the Classes and Interfaces. For example, if we have a Customer and Product class and the Product class is used inside the Customer class, making One-to-Many relationships. As the project proceeds tomorrow, we want to keep the product class from the Customer class as we want to use the Product and Customer classes independently. This is a structural change, and we don’t want this structural change to affect our project. This is where the Structural Design Pattern helps us. If this is unclear now, don’t worry; we will discuss Structural Design Patterns in detail in our upcoming articles.
+
+Examples of Structural Design Patterns are Adapter, Facade, Decorator, Composite, Proxy, Flyweight, and Bridge Design Patterns. These patterns concern how classes and objects can be composed to form larger structures. They help ensure that the entire structure doesn’t need to change when one part of a system changes.
+
+#Behavioral Design Patterns: 
+Behavioral Design Patterns deal with the Communication Between Classes and Objects. That means if you want to change the behavior of a class again, you want it to affect other classes of the project as well. For example, you have an Invoice class that currently applies taxes as 18%. Tomorrow, if you have to add another extra tax. That means you are changing the behavior of a class. To solve such Behavioral issues, Behavioral Design patterns come into the picture.
+
+Behavioral Design Patterns include Chain of Responsibility, Command,  Observer, Iterator, State, Template Method, Visitor, Strategy, Mediator, Memento, and Interpreter Design Pattern.
+

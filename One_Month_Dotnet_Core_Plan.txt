@@ -1,0 +1,192 @@
+#Week 1: Core Fundamentals & MVC Basics
+
+📘 Topics:
+What is .NET Core / .NET 6/7/8
+.NET CLI, SDK, Project Structure
+Dependency Injection
+MVC Architecture
+Routing
+Models, Views, Controllers
+
+🛠️ Practice:
+Create a new MVC app from scratch using CLI
+Implement a simple CRUD for a "Product" model
+Use ViewBag, ViewData, TempData in a controller
+
+Videos-
+<a href="https://www.youtube.com/watch?v=Ict3qXcW3Qo">FreeCodeCamp: .NET Core Full Course</a>
+<a href="https://www.youtube.com/watch?v=tToHhB0pU3c">DotNET: ASP.NET Core MVC Crash Course</a>
+
+PDF/Ref:
+<a href="https://learn.microsoft.com/en-us/aspnet/core/mvc/overview?view=aspnetcore-8.0">ASP.NET Core MVC Overview</a>
+<a href="https://cheatography.com/masroor/cheat-sheets/asp-net-core-routing/">Cheat Sheet PDF - MVC Routing</a>
+
+🎯 Goal:
+Understand how ASP.NET Core MVC works, and build a basic multi-page app.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+#Week 2: Entity Framework Core + Web API
+📘 Topics:
+EF Core: Code First + Migrations
+DbContext, DbSet, Relationships
+LINQ basics
+Creating RESTful APIs
+Model validation
+Attribute routing
+
+🛠️ Practice:
+Create a Customer + Orders model with One-to-Many relation
+Build an API for both models (GET, POST, PUT, DELETE)
+Test using Postman
+
+🎥 Videos:
+<a href="https://www.youtube.com/watch?v=9fO8yRtm2cY">Entity Framework Core Tutorial</a>
+<a href="https://www.youtube.com/watch?v=5WPeu8pT4Gg">ASP.NET Core Web API Tutorial</a>
+
+📄 PDF/Ref:
+<a href="https://learn.microsoft.com/en-us/ef/core/modeling/relationships?view=efcore-8.0">EF Core Relationships Guide PDF</a>
+<a href="https://learning.postman.com/docs/getting-started/introduction/">Postman API Testing Basics</a>
+
+🎯 Goal:
+Be comfortable building APIs, database integration, and querying data with LINQ.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+✅ Week 3: Authentication, Middleware, and Advanced MVC
+📘 Topics:
+ASP.NET Core Identity Basics
+Role & Policy-based Authorization
+Custom Middleware
+Error Handling
+Filters (Authorization, Exception, Result)
+Partial Views, View Components
+
+🛠️ Practice:
+Add login, register, and logout using Identity
+Restrict admin pages via role-based auth
+Create custom error-handling middleware
+
+🎥 Videos:
+<a href="https://www.youtube.com/watch?v=HnXn1BtwAB8">Authentication & Authorization in .NET Core</a>
+<a href="https://www.youtube.com/watch?v=pD6TUu9xN4s">Middleware in .NET Core</a>
+
+📄 PDF/Ref:
+<a href="https://learn.microsoft.com/en-us/aspnet/core/security/authentication/identity?view=aspnetcore-9.0&tabs=visual-studio">Microsoft Docs: Identity</a>
+<a href="https://dev.to/nkosi/aspnet-core-30-middleware-cheat-sheet-49jb">Cheat Sheet: ASP.NET Core Middleware</a>
+
+🎯 Goal:
+Secure your app with Identity, use filters/middleware, and structure complex views.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+✅ Week 4: Final Projects, Testing, Deployment
+📘 Topics:
+Unit Testing with xUnit, Moq
+Integration Testing with In-Memory EF
+Logging & Error Handling
+AppSettings, Configuration
+Deploying to IIS / Linux / Azure
+
+🛠️ Practice:
+Write unit tests for a controller using Moq
+Deploy your MVC or API project on IIS or local Kestrel
+Publish a GitHub repository
+
+🎥 Videos:
+<a href="https://www.youtube.com/watch?v=f9VoW8Q2Y0I">Unit Testing in ASP.NET Core</a>
+<a href="https://www.youtube.com/watch?v=mJQ6nS2UuwE">Deploy ASP.NET Core to IIS</a>
+
+📄 PDF/Ref:
+<a href="https://learn.microsoft.com/en-us/aspnet/core/test/razor-pages-tests?view=aspnetcore-9.0">ASP.NET Core Testing Guide</a>
+<a href="https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/?view=aspnetcore-8.0&tabs=windows">Deployment Guide</a>
+
+🎯 Goal:
+Finalize a project that’s secure, tested, and ready for deployment.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Great! Here's your complete 1-Month .NET Core Plan with:
+
+📌 Weekly Mini Projects
+🎯 Weekly Learning Goals
+❓ Interview Questions
+🧠 Practice Tasks
+📄 PDF/Reference Materials (Linked)
+
+✅ WEEKLY MINI PROJECTS
+🗓️ Week 1 – MVC + DI + Routing
+📘 Project: Product Catalog App
+
+Add products with name, price, and category
+Use MVC (Controller → Service → Repository pattern)
+Show product list and details using Views
+
+🔥 Extras:
+
+Use ViewBag to show welcome message
+Try partial views for product cards
+
+🗓️ Week 2 – EF Core + Web API + LINQ
+📘 Project: Customer Order API
+
+Models: Customer, Order (One-to-Many)
+Build Web API for CRUD
+Use EF Core and LINQ (filter orders by date, total, etc.)
+
+🔥 Extras:
+
+Add validation ([Required], [Range])
+Use Postman to test endpoints
+
+🗓️ Week 3 – Identity + Auth + Middleware
+📘 Project: Admin Panel with Login
+
+Register/login using Identity
+Role-based access (Admin/User)
+Create protected routes
+Add custom middleware to log requests
+
+🔥 Extras:
+
+Store user roles in DB using EF
+Customize the Identity UI
+
+🗓️ Week 4 – Testing + Deployment
+📘 Project: Employee Directory API + Test + Deploy
+
+Build REST API for employee data
+Write unit tests using xUnit + Moq
+Deploy using IIS or publish folder
+
+🔥 Extras:
+
+Use appsettings.json for environment-based config
+Integrate Swagger for API testing
+
+🎯 WEEKLY LEARNING GOALS
+Week Learning Goals
+1	Understand MVC Pattern, Routing, Controllers, Views, and DI
+2	Master EF Core, Data Annotations, CRUD APIs, and LINQ
+3	Implement Auth with Identity, use Middleware, Filters, and Secure App
+4	Learn Unit Testing, Logging, Config, Deployment & Hosting
+
+❓ INTERVIEW QUESTION SET (WEEK-WISE)
+Week 1: MVC + Basics
+What is the role of Startup.cs?
+Difference between ViewBag, ViewData, TempData?
+Explain Middleware. How does it work?
+
+Week 2: EF Core + APIs
+What is Code First vs DB First in EF Core?
+How do you implement relationships in EF Core?
+What is the purpose of Include() in EF Core?
+
+Week 3: Identity + Auth
+How does ASP.NET Core Identity work?
+Difference between Claims-based vs Role-based Authorization?
+How do you create a custom middleware?
+
+Week 4: Testing + Deployment
+How do you unit test a controller with dependency?
+What are the options to deploy a .NET Core app?
+How do you handle app configuration securely?
